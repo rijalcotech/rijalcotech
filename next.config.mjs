@@ -11,6 +11,10 @@ const nextConfig = {
         protocol: 'https',
         hostname: 'venturekartapi.walkershive.com.np',
       },
+      {
+        protocol: 'https',
+        hostname: 'images.unsplash.com',
+      },
     ],
   },
 };

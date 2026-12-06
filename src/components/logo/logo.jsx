@@ -7,8 +7,6 @@ import { useAppSelector } from "@/redux/hooks";
 
 import { RouterLink } from "@/routes/components";
 
-import { Image } from "../image";
-
 import { logoClasses } from "./classes";
 
 // ----------------------------------------------------------------------
@@ -25,7 +23,14 @@ export const Logo = forwardRef((props, ref) => {
     ...other
   } = props;
 
-  const logo = <Image alt="Logo" title="Logo" src={`${vendor?.logo}`} />;
+  const logo = (
+    <img
+      alt="Logo"
+      title="Logo"
+      src={`${vendor?.logo}`}
+      className="h-full w-full object-contain"
+    />
+  );
 
   return (
     <RouterLink
