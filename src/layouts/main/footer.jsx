@@ -91,15 +91,8 @@ export function Footer({ className = "", layoutQuery = "md", pages, categories, 
           {/* Logo + description + socials — col span 4 */}
           <div className="md:col-span-4 flex flex-col gap-3 items-center md:items-start">
             {/* Logo box */}
-            <div
-              className="inline-block p-2.5 rounded-2xl border border-white/20"
-              style={{
-                backgroundColor: "rgba(255, 255, 255, 0.95)",
-                backdropFilter: "blur(10px)",
-              }}
-            >
-              <Logo />
-            </div>
+
+            <Logo className="w-50 h-auto" />
 
             {/* Description */}
             <p
@@ -169,12 +162,28 @@ export function Footer({ className = "", layoutQuery = "md", pages, categories, 
               <h2 className={headingClass}>Company</h2>
               <div className="flex flex-col gap-3">
                 <RouterLink
+                  href={paths.about}
+                  title="About"
+                  className={footerLinkClass}
+                >
+                  {footerLinkArrow}
+                  About
+                </RouterLink>
+                <RouterLink
                   href={paths.blog.root}
                   title="Blogs"
                   className={footerLinkClass}
                 >
                   {footerLinkArrow}
                   Blogs
+                </RouterLink>
+                <RouterLink
+                  href={paths.contact}
+                  title="Contact"
+                  className={footerLinkClass}
+                >
+                  {footerLinkArrow}
+                  Contact
                 </RouterLink>
 
                 {pages?.map((link) => {

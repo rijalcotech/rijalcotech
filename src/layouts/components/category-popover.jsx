@@ -352,7 +352,7 @@ function CategoryItem({ category }) {
       <img
         alt={category.name}
         title={category.name}
-        src={category.web_image}
+        src={category.web_image || "/assets/placeholder.png"}
         className="h-8 w-8 shrink-0 rounded-full shadow-md object-cover"
       />
 
