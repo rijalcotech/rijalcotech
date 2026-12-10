@@ -5,7 +5,7 @@ import { paths } from "./routes/paths";
 // ----------------------------------------------------------------------
 
 export const CONFIG = {
-  appName: "Rijalco Tech",
+  appName: "Rijalco IT Solutions",
 
   appVersion: packageJson.version,
 

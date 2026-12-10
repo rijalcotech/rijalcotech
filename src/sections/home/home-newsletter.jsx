@@ -112,7 +112,7 @@ export function HomeNewsletter() {
 
         {/* Typography */}
         <h2 className="text-3xl md:text-4xl lg:text-5xl font-black tracking-tighter text-white mb-6 drop-shadow-lg">
-          Stay Ahead with {vendor?.vendor_name || "Rijalco Tech"}
+          Stay Ahead with {vendor?.vendor_name || "Rijalco IT Solutions"}
 
         </h2>
 
