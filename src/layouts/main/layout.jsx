@@ -25,6 +25,7 @@ import { AccountPopover } from "../components/account-popover";
 import { ProductSearchButton } from "../components/product-search-button";
 
 import { useGetPages, useGetCategories } from "@/api";
+import { WhatsAppButton } from "../components/whatsapp-button";
 
 export function MainLayout({
   sx,
@@ -152,6 +153,8 @@ export function MainLayout({
       sx={sx}
     >
       {renderMain()}
+      <WhatsAppButton />
     </LayoutSection>
+
   );
 }
