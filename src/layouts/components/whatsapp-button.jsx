@@ -6,12 +6,15 @@ import { useAppSelector } from "@/redux/hooks";
 
 // ----------------------------------------------------------------------
 
+// Used when the vendor has no contact info (977 is the Nepal country code)
+const FALLBACK_NUMBER = "9779851067469";
+
 export function WhatsAppButton() {
   const { vendor } = useAppSelector((state) => state.vendor);
   const appName = vendor?.vendor_name || CONFIG.appName;
 
   // wa.me takes the number with its country code and digits only
-  const number = vendor?.contact_info.replace(/\D/g, "");
+  const number = vendor?.contact_info?.replace(/\D/g, "") || FALLBACK_NUMBER;
   const message = `Hello ${appName}, I would like to ask about your services.`;
 
   return (
