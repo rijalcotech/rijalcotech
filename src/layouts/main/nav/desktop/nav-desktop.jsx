@@ -13,7 +13,7 @@ export function NavDesktop({
   ...other
 }) {
 
-  console.log(categories, 'flex cats')
+  // console.log(categories, 'flex cats')
 
   return (
     <Nav

@@ -12,6 +12,7 @@ import { HomeAbout } from "../home-about";
 import { HomeTechFeatures } from "../home-tech-features";
 import { HomeHighlightFeatures } from "../home-highlight-features";
 import { HomeFeaturedCategories } from "../home-featured-categories";
+import { HomeCategoryListing } from "../home-category-listing";
 import { HomeFeaturedBrands } from "../home-featured-brands";
 import { HomeTrendingProducts } from "../home-trending-products";
 import { HomeBestSellers } from "../home-best-sellers";
@@ -136,15 +137,18 @@ export function HomeView() {
             )}
           </div>
 
+          {/* Trending Products */}
+          <HomeTrendingProducts
+            products={recentProducts}
+          />
           {/* Featured Categories */}
           <HomeFeaturedCategories
             categories={categories}
           />
 
-          {/* Trending Products */}
-          <HomeTrendingProducts
-            products={recentProducts}
-          />
+          {/* Products by parent category (show_in_navbar only) */}
+          <HomeCategoryListing categories={categories} />
+
 
           {/* Testimonials */}
 
